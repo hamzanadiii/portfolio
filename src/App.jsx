@@ -11,6 +11,7 @@ function App() {
     <>
       <Navbar></Navbar>
       <Hero></Hero>
+      <Skills></Skills>
     </>
   );
 }

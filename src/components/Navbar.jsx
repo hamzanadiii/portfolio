@@ -1,22 +1,50 @@
+import { IoDownloadOutline } from "react-icons/io5";
 
 function Navbar() {
-    return(
-        <nav className="flex justify-between items-center py-3 px-6 bg-mist-900 shadow-lg">
-            <div className="py-3 ml-2 font-bold">
-                <a className="text-2xl" href="#">H<span className="text-purple-500">.</span ></a>
-            </div>
-            <div>
-                <ul className="flex gap-6 px-6">
-                    <li><a className="hover:underline hover:text-purple-600" href="#about">About Me</a></li>
-                    <li><a className="hover:underline hover:text-purple-600" href="#skills">Skills</a></li>
-                    <li><a className="hover:underline hover:text-purple-600" href="#projects">Projects</a></li>
-                </ul>
-            </div>
-            <div>
-                <a className="bg-purple-600 rounded-md px-3 py-2 hover:bg-purple-800 shadow-lg" href="#contact">Contact Me</a>
-            </div>
-        </nav>
-    );
+  return (
+    <nav className="flex items-center justify-between px-6 py-4 md:px-8">
+      <a href="#home" aria-label="Go to homepage">
+        <h1 className="text-2xl font-bold">
+          H<span>.</span>
+        </h1>
+      </a>
+
+      <ul className="hidden items-center gap-8 font-semibold md:flex">
+        <li>
+          <a className="transition hover:opacity-50" href="#about">
+            About Me
+          </a>
+        </li>
+
+        <li>
+          <a className="transition hover:opacity-50" href="#skills">
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a className="transition hover:opacity-50" href="#projects">
+            Projects
+          </a>
+        </li>
+
+        <li>
+          <a className="transition hover:opacity-50" href="#contact">
+            Contact Me
+          </a>
+        </li>
+      </ul>
+
+      <a
+        href="/Hamza-Ait-Mansour-Resume.pdf"
+        download
+        className="flex items-center gap-2 rounded-md border-2 border-black bg-black px-4 py-2 text-white transition hover:bg-white hover:text-black"
+      >
+        Resume
+        <IoDownloadOutline className="text-xl" />
+      </a>
+    </nav>
+  );
 }
 
 export default Navbar;

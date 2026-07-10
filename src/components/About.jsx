@@ -1,7 +1,14 @@
 
 function About() {
     return(
-        <h1>Hamza</h1>
+        <section>
+            <div>
+                <h1></h1>
+            </div>
+            <div>
+
+            </div>
+        </section>
     );
 }
 
