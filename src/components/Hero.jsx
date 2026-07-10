@@ -42,13 +42,15 @@ function Hero() {
         </div>
       </div>
 
-      <div className="flex justify-center">
-        <img
-          src="/images/hamza.png"
-          alt="Portrait of Hamza"
-          className="h-80 w-80 rounded-2xl object-cover shadow-xl md:h-96 md:w-96"
-        />
-      </div>
+        <div className="flex justify-center md:justify-end">
+            <div className="h-[520px] w-full max-w-[460px] overflow-hidden rounded-3xl">
+            <img
+                src="../src/assets/hero.png"
+                alt="Portrait of Hamza"
+                className="h-full w-full object-cover object-[center_20%]"
+            />
+        </div>
+        </div>
     </section>
   );
 }

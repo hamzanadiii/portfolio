@@ -3,9 +3,13 @@ import {
   FaReact,
   FaHtml5,
   FaCss3Alt,
+  FaJava,
+  FaPython,
 } from "react-icons/fa";
 
 import { IoLogoJavascript } from "react-icons/io5";
+import { SiSpringboot } from "react-icons/si";
+import { BiLogoPostgresql } from "react-icons/bi";
 
 function Skills() {
   const skills = [
@@ -28,6 +32,22 @@ function Skills() {
     {
       name: "React",
       icon: FaReact,
+    },
+    {
+        name: "Java",
+        icon: FaJava,
+    },
+    {
+        name: "SpringBoot",
+        icon: SiSpringboot,
+    },
+    {
+        name: "PostgreSQL",
+        icon: BiLogoPostgresql,
+    },
+    {
+        name: "Python",
+        icon: FaPython,
     },
   ];
 

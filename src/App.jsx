@@ -12,6 +12,10 @@ function App() {
       <Navbar></Navbar>
       <Hero></Hero>
       <Skills></Skills>
+      <About></About>
+      <Projects></Projects>
+      <Contact></Contact>
+      <Footer></Footer>
     </>
   );
 }
