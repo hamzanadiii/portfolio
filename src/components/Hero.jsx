@@ -21,21 +21,21 @@ function Hero() {
 
         <div className="mt-8 flex gap-4">
           <a
-            href=""
+            href="https://github.com/hamzanadiii"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Hamza's GitHub profile"
-            className="rounded-md border-2 border-black p-2 transition hover:-translate-y-1 hover:bg-black hover:text-white"
+            className="border-2 border-black p-2 transition hover:-translate-y-1 hover:bg-black hover:text-white"
           >
             <FaGithub className="text-3xl" />
           </a>
 
           <a
-            href=""
+            href="https://linkedin.com/in/aitmansourmz"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Hamza's LinkedIn profile"
-            className="rounded-md border-2 border-black p-2 transition hover:-translate-y-1 hover:bg-black hover:text-white"
+            className="border-2 border-black p-2 transition hover:-translate-y-1 hover:bg-black hover:text-white"
           >
             <FaLinkedin className="text-3xl" />
           </a>

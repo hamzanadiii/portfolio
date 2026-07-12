@@ -10,6 +10,7 @@ import {
 import { IoLogoJavascript } from "react-icons/io5";
 import { SiSpringboot } from "react-icons/si";
 import { BiLogoPostgresql } from "react-icons/bi";
+import { BsTypescript } from "react-icons/bs";
 
 function Skills() {
   const skills = [
@@ -28,6 +29,10 @@ function Skills() {
     {
       name: "JavaScript",
       icon: IoLogoJavascript,
+    },
+    {
+        name: "TypeScript",
+        icon: BsTypescript,
     },
     {
       name: "React",

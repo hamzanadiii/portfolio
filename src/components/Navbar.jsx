@@ -38,7 +38,7 @@ function Navbar() {
       <a
         href="/Hamza-Ait-Mansour-Resume.pdf"
         download
-        className="flex items-center gap-2 rounded-md border-2 border-black bg-black px-4 py-2 text-white transition hover:bg-white hover:text-black"
+        className="flex items-center gap-2 border-2 border-black bg-black px-4 py-2 text-white transition hover:bg-white hover:text-black"
       >
         Resume
         <IoDownloadOutline className="text-xl" />

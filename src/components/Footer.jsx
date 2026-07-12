@@ -61,7 +61,7 @@ function Footer() {
       </div>
 
       <p className="mx-auto mt-8 max-w-6xl text-center text-sm text-gray-500">
-        © {currentYear} Hamza. Built with React and stubbornness.
+        © {currentYear} Hamza. Built with React.
       </p>
     </footer>
   );

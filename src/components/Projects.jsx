@@ -4,27 +4,11 @@ function Projects() {
   const projects = [
     {
       number: "01",
-      title: "Crypto Screener Application",
+      title: "My Portfolio",
       description:
-        "A cryptocurrency dashboard that helps users explore market data, track prices, and discover useful information through a clean interface.",
-      image: "/images/projects/crypto-project.jpg",
-      link: "https://your-project-link.com",
-    },
-    {
-      number: "02",
-      title: "Euphoria — Ecommerce Website",
-      description:
-        "A modern ecommerce interface built to provide a simple shopping experience with product browsing, categories, and responsive layouts.",
-      image: "/images/projects/ecommerce-project.jpg",
-      link: "https://your-project-link.com",
-    },
-    {
-      number: "03",
-      title: "Blog Website",
-      description:
-        "A responsive blog platform designed for publishing articles through a clean, readable, and visually structured interface.",
-      image: "/images/projects/blog-project.jpg",
-      link: "https://your-project-link.com",
+        "A responsive personal portfolio built with React and Tailwind CSS to showcase my skills, projects, and my journey. The design uses a clean black-and-white visual style, structured sections, smooth navigation, and a mobile-friendly layout focused on simplicity and readability.",
+      image: "../src/assets/project1.png",
+      link: "https://portfolio-wheat-ten-21.vercel.app/",
     },
   ];
 

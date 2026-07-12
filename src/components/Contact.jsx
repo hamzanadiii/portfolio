@@ -50,7 +50,7 @@ ${message}`
               className="mt-8 flex w-fit items-center gap-3 font-semibold transition hover:opacity-60"
             >
               <FiMail className="text-2xl" />
-              your-email@gmail.com
+              hamzaaitmansour8@gmail.com
             </a>
 
             <div className="mt-8 flex gap-4">
