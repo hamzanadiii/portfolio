@@ -1,3 +1,5 @@
+import AboutImage from "../assets/about.png"
+
 function About() {
   return (
     <section id="about" className="bg-black px-6 py-20 text-white lg:px-20">
@@ -10,7 +12,7 @@ function About() {
       <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
         <div className="h-[520px] w-full max-w-md overflow-hidden border-2 border-white">
             <img
-                src="../src/assets/about.png"
+                src={AboutImage}
                 alt="Hamza working on a project"
                 className="h-full w-full origin-top-left scale-[1.12] object-cover object-top"
             />

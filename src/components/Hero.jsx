@@ -1,4 +1,5 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
+import HeroImage from "../assets/hero.png";
 
 function Hero() {
   return (
@@ -45,7 +46,7 @@ function Hero() {
         <div className="flex justify-center md:justify-end">
             <div className="h-[520px] w-full max-w-[460px] overflow-hidden rounded-3xl">
             <img
-                src="../src/assets/hero.png"
+                src={HeroImage}
                 alt="Portrait of Hamza"
                 className="h-full w-full object-cover object-[center_20%]"
             />

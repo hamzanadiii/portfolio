@@ -1,4 +1,5 @@
 import { FiExternalLink } from "react-icons/fi";
+import project1 from "../assets/project1.png";
 
 function Projects() {
   const projects = [
@@ -7,7 +8,7 @@ function Projects() {
       title: "My Portfolio",
       description:
         "A responsive personal portfolio built with React and Tailwind CSS to showcase my skills, projects, and my journey. The design uses a clean black-and-white visual style, structured sections, smooth navigation, and a mobile-friendly layout focused on simplicity and readability.",
-      image: "../src/assets/project1.png",
+      image: project1,
       link: "https://portfolio-wheat-ten-21.vercel.app/",
     },
   ];
